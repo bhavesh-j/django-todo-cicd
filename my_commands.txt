@@ -1,0 +1,69 @@
+    1  df -h
+    2  lscpu
+    3  ls
+    4  ll
+    5  mkdir projects
+    6  ll
+    7  ls
+    8  git clone https://github.com/shreys7/django-todo.git
+    9  ll
+   10  cd projects/
+   11  ll
+   12  cd ../
+   13  ll
+   14  ls
+   15  rm -rf django-todo/
+   16  df -h
+   17  ls
+   18  cd projects/
+   19  git clone https://github.com/shreys7/django-todo.git
+   20  ll
+   21  cd django-todo/
+   22  ll
+   23  python3 version
+   24  python3 -version
+   25  python3 --version
+   26  pip install django
+   27  sudo apt install python3-pip
+   28  sudo apt-get update
+   29  sudo apt install python3-pip
+   30  df -h
+   31  pip install django
+   32  pip3 install django
+   33  python3 get-pip.py --user
+   34  sudo python3 get-pip.py --user
+   35  curl -O https://bootstrap.pypa.io/get-pip.py
+   36  sudo python3 get-pip.py --user
+   37  python3 get-pip.py --user
+   38  sudo yum install python
+   39  pip3 install django
+   40  sudo apt install python3-django -y
+   41  df -h
+   42  ls
+   43  ll
+   44  cd projects/
+   45  ls
+   46  cd django-todo/
+   47  ls
+   48  python manage.py migrate
+   49  python3 manage.py migrate
+   50  python3 manage.py runserver
+   51  ls
+   52  cd todoApp/
+   53  ll
+   54  vi settings.py 
+   55  cat settings.py 
+   56  python3 manage.py migrate
+   57  cd ../
+   58  python3 manage.py migrate
+   59  python3 manage.py runserver
+   60  python3 manage.py runserver 0.0.0.0:8001
+   61  cd todoApp/
+   62  vi settings.py 
+   63  cat settings.py 
+   64  cd ../
+   65  python3 manage.py runserver 0.0.0.0:8001
+   66  nohup python3 manage.py runserver 0.0.0.0:8001 &
+   67  lsof -i:8001
+   68  history
+   69  history > my_commands.txt
